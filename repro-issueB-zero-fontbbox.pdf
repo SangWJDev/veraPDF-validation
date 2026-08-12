@@ -1,0 +1,112 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<<  /Length 45 >>
+stream
+BT
+/F1 20 Tf
+100 700 Td
+(\001\002\003) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type3
+   /FontMatrix [ 0.001 0 0 0.001 0 0 ]
+   /FontBBox [ 0 0 0 0 ]
+   /FirstChar 1 /LastChar 3
+   /Widths [ 500 500 500 ]
+   /CharProcs 6 0 R
+   /Encoding 7 0 R
+   /ToUnicode 8 0 R
+   /FontDescriptor 12 0 R
+>>
+endobj
+6 0 obj
+<< /GlyphA 9 0 R /GlyphB 10 0 R /GlyphC 11 0 R >>
+endobj
+7 0 obj
+<< /Type /Encoding /Differences [ 1 /GlyphA /GlyphB /GlyphC ] >>
+endobj
+8 0 obj
+<<  /Length 343 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CMapName /Custom def
+/CMapType 2 def
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+1 begincodespacerange
+<00> <ff>
+endcodespacerange
+3 beginbfchar
+<01> <0041>
+<02> <0042>
+<03> <0043>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+9 0 obj
+<<  /Length 41 >>
+stream
+500 0 0 -200 450 800 d1
+0 0 450 300 re f
+
+endstream
+endobj
+10 0 obj
+<<  /Length 41 >>
+stream
+500 0 0 -200 450 800 d1
+0 0 450 360 re f
+
+endstream
+endobj
+11 0 obj
+<<  /Length 41 >>
+stream
+500 0 0 -200 450 800 d1
+0 0 450 420 re f
+
+endstream
+endobj
+12 0 obj
+<< /Type /FontDescriptor /FontName /ReproType3B /Flags 32
+   /FontBBox [ 0 0 0 0 ] /ItalicAngle 0 /StemV 80
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000343 00000 n 
+0000000596 00000 n 
+0000000661 00000 n 
+0000000741 00000 n 
+0000001136 00000 n 
+0000001228 00000 n 
+0000001321 00000 n 
+0000001414 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+1541
+%%EOF

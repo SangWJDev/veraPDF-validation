@@ -1,0 +1,113 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<<  /Length 59 >>
+stream
+BT
+/F1 20 Tf
+300 700 Td
+[ (\001) 5 (\002) 5 (\003) ] TJ
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type3
+   /FontMatrix [ 1 0 0 1 0 0 ]
+   /FontBBox [ 0 -0.2 1 0.8 ]
+   /FirstChar 1 /LastChar 3
+   /Widths [ 0.5 0.5 0.5 ]
+   /CharProcs 6 0 R
+   /Encoding 7 0 R
+   /ToUnicode 8 0 R
+   /FontDescriptor 12 0 R
+>>
+endobj
+6 0 obj
+<< /GlyphA 9 0 R /GlyphB 10 0 R /GlyphC 11 0 R >>
+endobj
+7 0 obj
+<< /Type /Encoding /Differences [ 1 /GlyphA /GlyphB /GlyphC ] >>
+endobj
+8 0 obj
+<<  /Length 343 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CMapName /Custom def
+/CMapType 2 def
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+1 begincodespacerange
+<00> <ff>
+endcodespacerange
+3 beginbfchar
+<01> <0041>
+<02> <0042>
+<03> <0043>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+9 0 obj
+<<  /Length 44 >>
+stream
+0.5 0 0 -0.2 0.45 0.8 d1
+0 0 0.45 0.30 re f
+
+endstream
+endobj
+10 0 obj
+<<  /Length 44 >>
+stream
+0.5 0 0 -0.2 0.45 0.8 d1
+0 0 0.45 0.36 re f
+
+endstream
+endobj
+11 0 obj
+<<  /Length 44 >>
+stream
+0.5 0 0 -0.2 0.45 0.8 d1
+0 0 0.45 0.42 re f
+
+endstream
+endobj
+12 0 obj
+<< /Type /FontDescriptor /FontName /ReproType3A /Flags 32
+   /FontBBox [ 0 -0.2 1 0.8 ] /ItalicAngle 0
+   /Ascent 0.8 /Descent -0.2 /CapHeight 0.7 /StemV 80
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000357 00000 n 
+0000000607 00000 n 
+0000000672 00000 n 
+0000000752 00000 n 
+0000001147 00000 n 
+0000001242 00000 n 
+0000001338 00000 n 
+0000001434 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+1610
+%%EOF
